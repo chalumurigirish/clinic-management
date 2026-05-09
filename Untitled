@@ -1,0 +1,18 @@
+PAYLOAD_SECRET=replace-with-a-long-random-secret
+NEXT_PUBLIC_SERVER_URL=http://localhost:3000
+
+# Self-hosted MongoDB
+DATABASE_URI=mongodb://127.0.0.1:27017/clinic-management
+
+# S3-compatible object storage
+# Use your provider's bucket name, endpoint, region, and access keys.
+# Examples:
+# - MinIO: S3_REGION=us-east-1, S3_FORCE_PATH_STYLE=true
+# - Cloudflare R2: S3_REGION=auto, S3_FORCE_PATH_STYLE=true
+S3_BUCKET=clinic-management-media
+S3_REGION=us-east-1
+S3_ENDPOINT=http://127.0.0.1:9000
+S3_ACCESS_KEY_ID=replace-with-your-key
+S3_SECRET_ACCESS_KEY=replace-with-your-secret
+S3_FORCE_PATH_STYLE=true
+S3_SIGNED_DOWNLOAD_EXPIRY=3600
